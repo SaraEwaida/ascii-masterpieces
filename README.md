@@ -4,10 +4,10 @@ Famous paintings rebuilt from text characters. Every mark on the canvas is a gly
 
 Each painting is one self-contained HTML file with no libraries. To view one, download it and open it in Chrome.
 
-| The Scream (Edvard Munch) | Salvator Mundi (Leonardo da Vinci) |
-|---|---|
-| ![The Scream](the-scream/preview.jpg) | ![Salvator Mundi](salvator-mundi/preview.jpg) |
-| [`the_scream.html`](the-scream/the_scream.html) | [`salvator_mundi.html`](salvator-mundi/salvator_mundi.html) |
+| The Scream (Edvard Munch) | Salvator Mundi (Leonardo da Vinci) | The Death of Marat (Jacques-Louis David) |
+|---|---|---|
+| ![The Scream](the-scream/preview.jpg) | ![Salvator Mundi](salvator-mundi/preview.jpg) | ![The Death of Marat](the-death-of-marat/preview.jpg) |
+| [`the_scream.html`](the-scream/the_scream.html) | [`salvator_mundi.html`](salvator-mundi/salvator_mundi.html) | [`the_death_of_marat.html`](the-death-of-marat/the_death_of_marat.html) |
 
 ## How it works
 
@@ -23,4 +23,4 @@ Each painting is one self-contained HTML file with no libraries. To view one, do
 
 Add `#instant` to the URL to skip straight to the finished painting.
 
-Both source paintings are in the public domain.
+All the source paintings are in the public domain. In The Death of Marat, the crate's inscription and Charlotte Corday's letter are real lettering drawn glyph by glyph.
